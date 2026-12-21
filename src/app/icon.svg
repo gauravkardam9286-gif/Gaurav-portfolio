@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#ffffff" />
+  <rect x="2" y="2" width="60" height="60" rx="8" stroke="#0f294a" stroke-width="2" />
+  <rect x="10" y="10" width="44" height="44" rx="4" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="22" fill="#0f294a">GK</text>
+</svg>
