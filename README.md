@@ -1,4 +1,3 @@
-# Gaurav Kardam — Personal Portfolio
 # Gaurav Kardam — Portfolio
 
 My personal portfolio website built using Next.js, React and TypeScript.
