@@ -64,8 +64,8 @@ export function PortraitBackground({ photoSrc }: PortraitBackgroundProps) {
       <div
         className="
           absolute
-          right-[-16%] top-[6%] h-[250px] w-[250px]
-          sm:right-[-10%] sm:top-[8%] sm:h-[360px] sm:w-[360px]
+          right-[-14%] top-[86px] h-[230px] w-[230px]
+          sm:right-[-10%] sm:top-[84px] sm:h-[340px] sm:w-[340px]
           md:right-[-4%] md:top-1/2 md:h-[460px] md:w-[460px] md:-translate-y-1/2
           lg:right-[1%] lg:h-[min(74vh,590px)] lg:w-[min(74vh,590px)]
           xl:right-[4%] xl:h-[min(78vh,640px)] xl:w-[min(78vh,640px)]

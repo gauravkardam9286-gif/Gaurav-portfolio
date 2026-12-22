@@ -54,10 +54,10 @@ export function HeroSection({
             </div>
 
             {/* Primary actions */}
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-md bg-[#0f294a] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1e3a8a] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-md bg-[#0f294a] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1e3a8a] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
               >
                 View Projects
                 <ArrowDownRight className="h-4 w-4" />
@@ -66,7 +66,7 @@ export function HeroSection({
               <button
                 type="button"
                 onClick={onRequestResume}
-                className="inline-flex items-center gap-2 rounded-md border border-slate-900/30 bg-slate-200/85 px-5 py-2.5 text-sm font-medium text-slate-950 transition-colors hover:border-slate-900/50 hover:bg-slate-300/85 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-md border border-slate-900/30 bg-slate-200/85 px-5 py-2.5 text-sm font-medium text-slate-950 transition-colors hover:border-slate-900/50 hover:bg-slate-300/85 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
               >
                 <Download className="h-4 w-4 text-slate-700" />
                 Download Resume

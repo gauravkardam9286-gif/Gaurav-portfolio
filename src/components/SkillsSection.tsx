@@ -31,7 +31,7 @@ export function SkillsSection() {
                 key={item.id}
                 className="eng-card eng-card-hover overflow-hidden rounded-lg"
               >
-                <div className="flex items-center justify-between border-b border-slate-900/15 bg-slate-900/[0.08] px-4 py-2 font-mono text-[11px] font-medium text-slate-800">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-900/15 bg-slate-900/[0.08] px-4 py-2 font-mono text-[11px] font-medium text-slate-800">
                   <span className="inline-flex items-center gap-1.5">
                     {isPython ? (
                       <FileCode2 className="h-3.5 w-3.5 text-blue-800" />

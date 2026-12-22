@@ -14,10 +14,23 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_URL = "https://gaurav-portfolio-hackode2.vercel.app/";
+const OG_IMAGE = {
+  url: "/images/og-preview.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Gaurav Kardam | Personal Portfolio",
+  type: "image/jpeg",
+};
+
 export const metadata: Metadata = {
-  title: "Gaurav Kardam — ECE Student, Python Learner & Embedded Systems",
+  metadataBase: new URL(SITE_URL),
+  title: "Gaurav Kardam | Personal Portfolio",
   description:
-    "Personal portfolio of Gaurav Kardam, Electronics and Communication Engineering student at Raj Kumar Goel Institute of Technology (RKGIT), affiliated with AKTU.",
+    "B.Tech ECE Student at RKGIT | Python Programmer | Electronics, Embedded Systems and VLSI Enthusiast.",
+  alternates: {
+    canonical: SITE_URL,
+  },
   keywords: [
     "Gaurav Kardam",
     "ECE Student",
@@ -32,10 +45,21 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Gaurav Kardam" }],
   openGraph: {
-    title: "Gaurav Kardam — Personal Engineering Portfolio",
+    title: "Gaurav Kardam | Personal Portfolio",
     description:
-      "Electronics and Communication Engineering student at RKGIT (AKTU) interested in programming, Python, electronics, embedded systems, VLSI, and semiconductor technology.",
+      "Explore my projects, skills, education and learning journey.",
+    url: SITE_URL,
+    siteName: "Gaurav Kardam Portfolio",
+    locale: "en_IN",
     type: "website",
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gaurav Kardam | Personal Portfolio",
+    description:
+      "Explore my projects, skills, education and learning journey.",
+    images: [OG_IMAGE.url],
   },
 };
 
